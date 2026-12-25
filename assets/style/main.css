@@ -1,4 +1,5 @@
-@import url(http://fonts.googleapis.com/css?family=EB+Garamond);
+@font-face{font-family:'EB Garamond';font-weight:400;font-display:swap;src:url('eb-garamond-latin-400-normal.woff2') format('woff2')}
+
 html {
   box-sizing: border-box; }
 
@@ -497,7 +498,7 @@ html, body {
   #fold {
     padding: 2.5rem 0; }
     #fold .cycle-bg-image {
-      background-image: url(/assets/img/fold-bg.png) !important;
+      background-image: url(../img/fold-bg.png) !important;
       opacity: 1 !important; }
     #fold .logo-container img.logo {
       width: 75vw;
